@@ -8,9 +8,9 @@ Monorepo for the LensMate software: Expo companion app, protocol schema, core do
 | ------------------- | ---------------------------------------------------- |
 | `apps/mobile`       | Expo app (iOS and Android)                           |
 | `packages/core`     | Pure TypeScript domain logic                         |
-| `packages/protocol` | Versioned Protocol Buffers schema and drift check          |
+| `packages/protocol` | Versioned Protocol Buffers schema and drift check    |
 | `services/broker`   | Server-side provider broker (planned)                |
-| `tools/simulator`   | Virtual glasses simulator used by the mobile app                            |
+| `tools/simulator`   | Virtual glasses simulator used by the mobile app     |
 | `firmware`          | ESP-IDF firmware (planned, host-testable parts only) |
 | `e2e`               | Maestro flows (planned)                              |
 | `docs`              | Architecture, decisions, runbooks                    |
